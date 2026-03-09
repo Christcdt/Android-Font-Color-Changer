@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">cctp_j</string>
+    <string name="android_text">ANDROID</string>
+    <string name="norm">Normal</string>
+    <string name="ital">Italique</string>
+    <string name="has">Hasard</string>
+</resources>

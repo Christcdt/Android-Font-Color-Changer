@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">cctp_j</string>
+    <string name="android_text">ANDROID</string>
+    <string name="norm">Normal</string>
+    <string name="ital">Italic</string>
+    <string name="has">Random</string>
+</resources>

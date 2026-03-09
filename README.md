@@ -1,2 +1,11 @@
-# Android-Font-Color-Changer
-Application qui modifie les couleur d'une texte avec nuanceur de couleur
+# Android Font Color Changer
+
+Application Android permettant de modifier la police et la couleur d'un texte.
+
+## Technologie
+- Java
+- Android Studio
+
+## Projet académique
+UE Programmation mobile
+Université de La Réunion - Mars 2026
